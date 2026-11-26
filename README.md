@@ -1,8 +1,13 @@
-# equivariant-convnext
+<h1 align='center'>equivariant-convnext</h1>
+<p align="center">
+  <a href="https://arxiv.org/abs/2611.34140" target="_blank"><img src="https://img.shields.io/badge/arXiv-2611.34140-brightgreen"></a>
+  <a href="https://alphaxiv.org/abs/2611.34140" target="_blank"><img src="https://img.shields.io/badge/alphaXiv-2611.34140-red"></a>
+  <a href="https://huggingface.co/papers/2611.34140" target="_blank"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Papers-blue"></a>
+</p>
 
-This repository contains the code for training the equivariant ConvNeXt-C4.
-Both equivariant or invariant readout are supported for the model.
-Other related architectures available are the standard ConvNext-Small,
+Code for the equivariant ConvNeXt-C4.
+Both equivariant and invariant readout are supported.
+Also includes code for training standard ConvNext-Small,
 ReViT-C4 and the non-equivariant CvT.
 
 ![ConvNeXt-C4 architecture](equivariant_convnext.png)
@@ -143,3 +148,16 @@ standard deviation for each dataset and scale, including controls when requested
 These values also give the global–local accuracy gap used in the paper.
 `records.json` keeps each seed's accuracy, cross-entropy, class results, and
 training history. Each run also saves the source split and selected checkpoint.
+
+
+## 📄 Citation
+Feel free to use the following citation if you found our paper, metric or code useful:
+```bibtex
+@inproceedings{hoelzl2026equiconvnext,
+title={Benefit of Structured Representations: When Equivariance Helps in Image Classification},
+author={H{\"o}lzl, Florian A. and Rueckert, Daniel and Kaissis, Georgios},
+booktitle={NeurIPS 2026 Workshop on Symmetry and Geometry in Neural Representations (Proceedings Track)},
+year={2026},
+url={https://openreview.net/forum?id=d9hpPZyUBG}
+}
+```
