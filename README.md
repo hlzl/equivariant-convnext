@@ -2,7 +2,7 @@
 <p align="center">
   <a href="https://arxiv.org/abs/2611.34140" target="_blank"><img src="https://img.shields.io/badge/arXiv-2611.34140-brightgreen"></a>
   <a href="https://alphaxiv.org/abs/2611.34140" target="_blank"><img src="https://img.shields.io/badge/alphaXiv-2611.34140-red"></a>
-  <a href="https://huggingface.co/papers/2611.34140" target="_blank"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Papers-blue"></a>
+  <a href="https://huggingface.co/spaces/hlzl/equivariant-convnext-c4" target="_blank"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Demo-blue"></a>
 </p>
 
 Code for the equivariant ConvNeXt-C4.
